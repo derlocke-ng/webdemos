@@ -25,7 +25,7 @@
           <li><a href="#rezept">Mit Rezept zu uns</a></li>
           <li><a href="#leistungen">Leistungen</a></li>
           <li><a href="#praxis">Praxis</a></li>
-          <li><a href="#termin">Termin anfragen</a></li>
+          <li><a href="#termin">Termin buchen</a></li>
         </ul>
       </nav>
     </div>
@@ -106,8 +106,8 @@
 
     <section class="band" id="termin" aria-labelledby="termin-title">
       <div class="wrap">
-        <h2 class="title" id="termin-title">Termin anfragen</h2>
-        <p class="intro">Sie müssen nicht anrufen. Schreiben Sie uns, wann Sie Zeit haben – wir schlagen Ihnen passende Termine per E-Mail vor.</p>
+        <h2 class="title" id="termin-title">Termin buchen</h2>
+        <p class="intro">Sie müssen nicht anrufen: Wählen Sie einen freien Termin, wir bestätigen ihn per E-Mail. Wir fragen dabei nur das Nötigste ab.</p>
         <form id="termin-form" novalidate>
           <div class="two">
             <div class="field"><label for="region">Worum geht es?</label><select id="region"></select></div>
@@ -115,20 +115,19 @@
               <div class="opts"><label><input type="radio" name="rezept" value="ja" checked> Ja</label><label><input type="radio" name="rezept" value="nein"> Nein, Selbstzahler</label></div>
             </fieldset>
           </div>
-          <fieldset><legend>Wann passt es Ihnen?</legend>
-            <div class="opts">
-              <label><input type="checkbox" name="zeit" value="morgens"> morgens</label>
-              <label><input type="checkbox" name="zeit" value="mittags"> mittags</label>
-              <label><input type="checkbox" name="zeit" value="nachmittags"> nachmittags</label>
-              <label><input type="checkbox" name="zeit" value="abends"> abends</label>
-            </div>
+          <fieldset class="slots">
+            <legend>Freier Termin</legend>
+            <p class="slot-note">Dauer 25 Minuten. Die Zeiten kommen direkt aus dem Praxiskalender – belegte Zeiten sind ausgeblendet.</p>
+            <div class="days" id="days" role="group" aria-label="Tag wählen"></div>
+            <div class="times" id="times" role="group" aria-label="Uhrzeit wählen" aria-live="polite"></div>
+            <p class="picked" id="picked" aria-live="polite">Noch kein Termin gewählt.</p>
           </fieldset>
-          <div class="field"><label for="notiz">Was sollten wir vorher wissen? <span style="font-weight:300">(optional)</span></label><textarea id="notiz"></textarea></div>
+          <div class="field"><label for="notiz">Nachricht <span style="font-weight:300">(optional)</span></label><textarea id="notiz" placeholder="Zum Beispiel: Ich komme mit Gehstützen."></textarea><p class="slot-note">Bitte schreiben Sie hier keine Diagnosen oder Befunde – die besprechen wir in der Praxis.</p></div>
           <div class="two">
             <div class="field"><label for="name">Name</label><input type="text" id="name" autocomplete="name" required></div>
             <div class="field"><label for="email">E-Mail</label><input type="email" id="email" autocomplete="email" required></div>
           </div>
-          <button class="btn" type="submit">Anfrage vorbereiten</button>
+          <button class="btn" type="submit">Termin buchen</button>
           <pre class="out" id="termin-out" hidden aria-live="polite"></pre>
         </form>
       </div>

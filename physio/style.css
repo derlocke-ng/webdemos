@@ -127,3 +127,21 @@ form .btn { justify-self: start; }
 
 footer { border-top: 1px solid var(--rule); padding: 26px 0 40px; font-size: .95rem; color: var(--ink-2); }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+
+/* Terminauswahl */
+.slots { display: grid; gap: 12px; }
+.slot-note { margin: 0; font-size: .92rem; color: var(--ink-2); }
+.days { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 8px; scroll-snap-type: x proximity; }
+.days button, .times button {
+  font: 400 1rem var(--font); color: var(--ink); background: var(--bg); border: 1px solid var(--rule); border-radius: 12px; cursor: pointer;
+}
+.days button { flex: none; min-width: 76px; padding: 10px 12px; text-align: center; line-height: 1.25; scroll-snap-align: start; }
+.days button b { display: block; font-weight: 500; font-size: 1.25rem; }
+.days button small { font-size: .82rem; color: var(--ink-2); }
+.days button[aria-pressed="true"], .times button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.days button[aria-pressed="true"] small { color: #d7e3df; }
+.days button:disabled { opacity: .45; cursor: not-allowed; }
+.times { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); }
+.times button { padding: 10px 0; }
+.times button:hover, .days button:not(:disabled):hover { border-color: var(--teal); }
+.picked { margin: 0; font-weight: 500; }

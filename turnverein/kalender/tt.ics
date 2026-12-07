@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//derlocke.com//webdemos TV Musterhausen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TV Musterhausen – Tischtennis
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:19777c2ead4e6235@tv-musterhausen.example
+DTSTAMP:20261207T120000Z
+DTSTART;TZID=Europe/Berlin:20270112T190000
+DTEND;TZID=Europe/Berlin:20270112T220000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Tischtennis – Erwachsene
+LOCATION:Schulturnhalle Musterhausen\, Halle 2\, Schulstraße 5\, 12345 Mus
+ terhausen
+DESCRIPTION:TV Musterhausen 1898 e.V. (Demo – erfundener Verein). In den 
+ Schulferien ruht das Training.
+END:VEVENT
+BEGIN:VEVENT
+UID:1fcb75d83c0407bb@tv-musterhausen.example
+DTSTAMP:20261207T120000Z
+DTSTART;TZID=Europe/Berlin:20270114T170000
+DTEND;TZID=Europe/Berlin:20270114T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Tischtennis – Jugend
+LOCATION:Schulturnhalle Musterhausen\, Halle 2\, Schulstraße 5\, 12345 Mus
+ terhausen
+DESCRIPTION:TV Musterhausen 1898 e.V. (Demo – erfundener Verein). In den 
+ Schulferien ruht das Training.
+END:VEVENT
+BEGIN:VEVENT
+UID:6300adcd40f4c9f5@tv-musterhausen.example
+DTSTAMP:20261207T120000Z
+DTSTART;TZID=Europe/Berlin:20270116T100000
+DTEND;TZID=Europe/Berlin:20270116T120000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Tischtennis – Offenes Training
+LOCATION:Schulturnhalle Musterhausen\, Halle 2\, Schulstraße 5\, 12345 Mus
+ terhausen
+DESCRIPTION:TV Musterhausen 1898 e.V. (Demo – erfundener Verein). In den 
+ Schulferien ruht das Training.
+END:VEVENT
+END:VCALENDAR
