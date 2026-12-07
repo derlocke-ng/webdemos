@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beispiel-Webseiten – Maximilian Locke, IT Freelancer</title>
+  <meta name="description" content="Drei Beispiel-Webseiten für erfundene Kunden: Schreinerei, Sportverein und Physiotherapie-Praxis. Schnell, ohne Tracking und ohne Baukasten.">
+  <meta name="robots" content="noindex">
+  <style>
+    :root { --bg: #0b0e13; --surface: #12171f; --line: #263040; --text: #e8edf3; --text-2: #b4bfcc; --accent: #4fe0a6; }
+    @media (prefers-color-scheme: light) { :root { --bg: #f6f7f9; --surface: #fff; --line: #dde3ea; --text: #0d131b; --text-2: #364352; --accent: #067552; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text-2); font: 400 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .wrap { width: min(100% - 40px, 1120px); margin-inline: auto; }
+    header { padding: 56px 0 24px; }
+    header p.back { margin: 0 0 32px; font-size: .95rem; }
+    h1 { color: var(--text); font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -.03em; margin: 0 0 16px; }
+    .intro { max-width: 62ch; margin: 0; font-size: 1.12rem; }
+    .demos { display: grid; gap: 56px; padding: 40px 0 24px; }
+    .demo { display: grid; gap: 24px 40px; align-items: center; }
+    @media (min-width: 900px) { .demo { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } }
+    .demo img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; }
+    .demo h2 { color: var(--text); font-size: 1.6rem; letter-spacing: -.02em; margin: 0 0 4px; }
+    .demo .for { margin: 0 0 14px; }
+    .demo .job { margin: 0 0 14px; color: var(--text); }
+    .demo ul { margin: 0 0 20px; padding-left: 1.2em; }
+    .demo li { margin-bottom: 4px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+    .btn { display: inline-block; background: var(--accent); color: var(--bg); font-weight: 600; text-decoration: none; padding: 11px 20px; border-radius: 999px; }
+    .btn:hover { filter: brightness(1.08); color: var(--bg); }
+    .common { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 28px 0; margin: 24px 0 0; display: grid; gap: 12px 40px; }
+    @media (min-width: 800px) { .common { grid-template-columns: 1fr 1fr; } }
+    .common h2 { color: var(--text); font-size: 1.25rem; margin: 0; }
+    .common p { margin: 0; }
+    .cta { padding: 40px 0 64px; }
+    .cta p { margin: 0 0 18px; max-width: 60ch; }
+    footer { font-size: .9rem; padding: 0 0 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="back"><a href="https://derlocke.com">derlocke.com</a> – Maximilian Locke, IT Freelancer</p>
+      <h1>Beispiel-Webseiten</h1>
+      <p class="intro">Drei Webseiten für erfundene Kunden. Jede ist für das gebaut, was die Besucher dort erledigen wollen – und alle sind schnell, ohne Tracking und ohne Baukasten.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="demos">
+      <article class="demo">
+        <a href="schreinerei/"><img src="img/schreinerei.webp" width="960" height="600" alt="Startseite der Schreinerei Brandl mit großer Überschrift und einem aufgeklappten gelben Zollstock"></a>
+        <div>
+          <h2>Schreinerei Brandl</h2>
+          <p class="for">Für Handwerksbetriebe</p>
+          <p class="job">Besucher wollen sehen, was gebaut wird, und ein Aufmaß anfragen.</p>
+          <ul>
+            <li>Werkzeichnungen mit Maßen statt austauschbarer Stockfotos</li>
+            <li>Ablauf mit realistischen Wochenangaben</li>
+            <li>Anfrageformular, das Maße und Holzart gleich mit abfragt</li>
+          </ul>
+          <div class="links"><a class="btn" href="schreinerei/">Seite ansehen</a><a href="https://github.com/derlocke-ng/webdemos/tree/main/schreinerei">Quellcode</a></div>
+        </div>
+      </article>
+
+      <article class="demo">
+        <a href="turnverein/"><img src="img/turnverein.webp" width="960" height="600" alt="Startseite des TV Musterhausen mit Hallenboden, farbigen Spielfeldlinien und dem Kasten „Heute in der Halle“"></a>
+        <div>
+          <h2>TV Musterhausen 1898 e.V.</h2>
+          <p class="for">Für Vereine</p>
+          <p class="job">Besucher wollen wissen, wann Training ist – und vorbeikommen.</p>
+          <ul>
+            <li>„Heute in der Halle“ zeigt automatisch das Training des Tages</li>
+            <li>Trainingsplan zum Filtern nach Abteilung</li>
+            <li>Jede Abteilung hat eine feste Farbe, vom Hallenboden bis zum Plan</li>
+            <li>Beiträge auf einen Blick und Mitgliedsantrag</li>
+          </ul>
+          <div class="links"><a class="btn" href="turnverein/">Seite ansehen</a><a href="https://github.com/derlocke-ng/webdemos/tree/main/turnverein">Quellcode</a></div>
+        </div>
+      </article>
+
+      <article class="demo">
+        <a href="physio/"><img src="img/physio.webp" width="960" height="600" alt="Startseite der Physiotherapie am Lindenplatz mit der Frage „Wo tut es weh?“ und einer Körperkarte"></a>
+        <div>
+          <h2>Physiotherapie am Lindenplatz</h2>
+          <p class="for">Für Praxen</p>
+          <p class="job">Besucher wollen wissen, ob ihnen hier geholfen wird, und einen Termin – ohne anzurufen.</p>
+          <ul>
+            <li>Körperkarte „Wo tut es weh?“ mit passenden Behandlungen</li>
+            <li>Terminanfrage mit Wunschzeiten, vorausgefüllt aus der Körperkarte</li>
+            <li>Große, gut lesbare Schrift; alles auch mit der Tastatur bedienbar</li>
+          </ul>
+          <div class="links"><a class="btn" href="physio/">Seite ansehen</a><a href="https://github.com/derlocke-ng/webdemos/tree/main/physio">Quellcode</a></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="common">
+      <h2>Bei allen drei Seiten</h2>
+      <p>Keine Cookies, kein Tracking, keine Schriften oder Skripte von fremden Servern. Jede Seite lädt mit weniger als 200 KB und passt sich an Handy, Tablet und Bildschirm an. Die Formulare sind Demos und verschicken nichts.</p>
+    </div>
+
+    <div class="cta">
+      <p>Alle Betriebe, Vereine, Personen und Adressen auf diesen Seiten sind erfunden. Eine Seite wie diese für Ihren Betrieb oder Verein? Beschreiben Sie kurz, was Sie brauchen – ich antworte schriftlich mit einem Festpreis.</p>
+      <a class="btn" href="https://derlocke.com/#kontakt">Projekt schriftlich anfragen</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap"><a href="https://derlocke.com/impressum.html">Impressum</a> · <a href="https://derlocke.com/datenschutz.html">Datenschutz</a></div>
+  </footer>
+</body>
+</html>

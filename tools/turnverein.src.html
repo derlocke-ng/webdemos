@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TV Musterhausen 1898 e.V. – Training, Abteilungen, Mitmachen (Demo)</title>
+  <meta name="description" content="Beispielseite für einen Sportverein: Trainingsplan mit Filter, Abteilungen, Beiträge und Mitgliedsantrag. Fiktiver Verein, gestaltet von derlocke.com.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2313233f'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23f2b705' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-bar">
+    <div class="wrap"><p>Beispielseite mit einem erfundenen Verein. Gestaltet und gebaut von <a href="https://derlocke.com">Maximilian Locke</a> – <a href="../">weitere Beispiele</a></p></div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a class="logo" href="#">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#13233f"/><circle cx="22" cy="22" r="14" fill="none" stroke="#f2b705" stroke-width="3"/><path d="M8 22h28M22 8v28" stroke="#fff" stroke-width="2"/></svg>
+        <span><strong>TV Musterhausen</strong><span>Turnverein von 1898 e.V.</span></span>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#training">Training</a></li>
+          <li><a href="#abteilungen">Abteilungen</a></li>
+          <li><a href="#mitmachen">Mitmachen</a></li>
+          <li><a href="#termine">Termine</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <h1 id="hero-title">Komm vorbei.<br>Die ersten zwei Trainings sind frei.</h1>
+        <div class="hero-intro">
+          <p>Turnen, Volleyball, Tischtennis, Yoga und Kinderturnen in der Schulturnhalle Musterhausen – für alle ab drei Jahren.</p>
+          <p><a class="btn" href="#training">Trainingszeiten ansehen</a></p>
+        </div>
+      </div>
+      <div class="floor">
+        {{FLOOR}}
+        <aside class="today" aria-labelledby="today-title">
+          <h2 id="today-title">Heute in der Halle</h2>
+          <div id="today-list"><p>Der Trainingsplan steht weiter unten.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="training" aria-labelledby="training-title">
+      <div class="wrap">
+        <h2 class="big" id="training-title">Trainingsplan</h2>
+        <p class="lead">Wähle die Abteilungen aus, die dich interessieren. Alle Trainings finden in der Schulturnhalle in der Schulstraße 5 statt.</p>
+        <ul class="filters" id="filters" aria-label="Abteilungen ein- und ausblenden"></ul>
+        <div class="week" id="week" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="abteilungen" aria-labelledby="abteilungen-title" style="background:#fff">
+      <div class="wrap">
+        <h2 class="big" id="abteilungen-title">Abteilungen</h2>
+        <p class="lead">Jede Abteilung hat ihre Farbe – dieselbe wie ihre Linien auf dem Hallenboden und im Trainingsplan.</p>
+        <div class="depts">
+          <article class="dept-card dept dept-kinder"><h3>Kinderturnen</h3><p>Klettern, Balancieren, Rollen: Bewegungslandschaften für Kinder von 3 bis 10 Jahren.</p><p class="who">Leitung: Sabine Muster</p></article>
+          <article class="dept-card dept dept-turnen"><h3>Turnen</h3><p>Boden, Reck und Sprung für Jugendliche und Erwachsene – vom ersten Rad bis zum Wettkampf.</p><p class="who">Leitung: Andreas Beispiel</p></article>
+          <article class="dept-card dept dept-volley"><h3>Volleyball</h3><p>Damenmannschaft in der Bezirksliga, eine Jugendgruppe und eine Hobby-Mixed-Runde ohne Ligabetrieb.</p><p class="who">Leitung: Julia Demo</p></article>
+          <article class="dept-card dept dept-tt"><h3>Tischtennis</h3><p>Zwei Herrenmannschaften, Jugendtraining und samstags ein offenes Training für alle.</p><p class="who">Leitung: Tobias Probe</p></article>
+          <article class="dept-card dept dept-yoga"><h3>Yoga und Rücken</h3><p>Ruhige Kurse im Gymnastikraum, auch für Einsteiger und Ältere. Matten sind vorhanden.</p><p class="who">Leitung: Petra Test</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="join" id="mitmachen" aria-labelledby="mitmachen-title">
+      <div class="wrap join-grid">
+        <div>
+          <h2 class="big" id="mitmachen-title">Mitmachen</h2>
+          <p class="lead">Probetraining ohne Anmeldung: Sportsachen und saubere Hallenschuhe mitbringen, fertig. Wenn es dir gefällt, wirst du Mitglied.</p>
+          <table class="fees">
+            <thead><tr><th scope="col">Mitgliedschaft</th><th scope="col">pro Monat</th></tr></thead>
+            <tbody>
+              <tr><td>Kinder und Jugendliche bis 17</td><td>8 €</td></tr>
+              <tr><td>Erwachsene</td><td>14 €</td></tr>
+              <tr><td>Ermäßigt (Studium, Ausbildung, Rente)</td><td>9 €</td></tr>
+              <tr><td>Familie (alle im Haushalt)</td><td>28 €</td></tr>
+            </tbody>
+          </table>
+          <p class="note">Einmalige Aufnahmegebühr 10 €. Der Beitrag wird vierteljährlich per Lastschrift eingezogen. Alle Abteilungen sind im Beitrag enthalten.</p>
+        </div>
+        <form id="join-form" novalidate>
+          <h3>Mitglied werden</h3>
+          <div class="two">
+            <div class="field"><label for="vorname">Vorname</label><input id="vorname" autocomplete="given-name" required></div>
+            <div class="field"><label for="nachname">Nachname</label><input id="nachname" autocomplete="family-name" required></div>
+          </div>
+          <div class="two">
+            <div class="field"><label for="jahr">Geburtsjahr</label><input id="jahr" inputmode="numeric" maxlength="4" autocomplete="bday-year"></div>
+            <div class="field"><label for="abt">Abteilung</label>
+              <select id="abt"><option>Kinderturnen</option><option>Turnen</option><option>Volleyball</option><option>Tischtennis</option><option>Yoga und Rücken</option></select>
+            </div>
+          </div>
+          <div class="field"><label for="email">E-Mail</label><input id="email" type="email" autocomplete="email" required></div>
+          <button class="btn" type="submit">Antrag vorbereiten</button>
+          <pre class="out" id="join-out" hidden aria-live="polite"></pre>
+        </form>
+      </div>
+    </section>
+
+    <section id="termine" aria-labelledby="termine-title">
+      <div class="wrap">
+        <h2 class="big" id="termine-title">Termine</h2>
+        <ol class="events">
+          <li><time datetime="2027-03-14">14.3.<small>Sonntag, 10 Uhr</small></time><div><h3>Jahreshauptversammlung</h3><p>Vereinsheim am Sportplatz. Berichte der Abteilungen, Wahl des Vorstands.</p></div></li>
+          <li><time datetime="2027-05-23">23.5.<small>Sonntag, ab 11 Uhr</small></time><div><h3>Vereinsfest</h3><p>Mitmach-Stationen für Kinder, Schauturnen um 14 Uhr, Kuchenbuffet der Volleyballerinnen.</p></div></li>
+          <li><time datetime="2027-06-12">12.6.<small>Samstag, ab 9 Uhr</small></time><div><h3>Mixed-Volleyballturnier</h3><p>Zwölf Hobbyteams aus dem Landkreis. Anmeldung für Teams bis 31. Mai.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="kontakt" aria-labelledby="kontakt-title" style="background:#fff">
+      <div class="wrap">
+        <h2 class="big" id="kontakt-title">Kontakt</h2>
+        <div class="contact">
+          <div><h3>Geschäftsstelle</h3><p>TV Musterhausen 1898 e.V.<br>Schulstraße 5<br>12345 Musterhausen</p></div>
+          <div><h3>Schreib uns</h3><p><a href="mailto:info@tv-musterhausen.example">info@tv-musterhausen.example</a><br>Wir antworten meist innerhalb von zwei Tagen.</p></div>
+          <div><h3>Halle</h3><p>Schulturnhalle Musterhausen, Eingang über den Pausenhof. In den bayerischen Schulferien ruht das Training.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Der TV Musterhausen ist ein erfundener Verein. Alle Namen und Angaben sind Beispiele.</span>
+      <span><a href="https://derlocke.com/impressum.html">Impressum</a> · <a href="https://derlocke.com/datenschutz.html">Datenschutz</a></span>
+    </div>
+  </footer>
+
+  <script src="plan.js"></script>
+</body>
+</html>

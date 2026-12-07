@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schreinerei Brandl – Möbel nach Maß (Demo)</title>
+  <meta name="description" content="Beispielseite für eine Schreinerei: Einbauschränke, Treppen, Küchen und Reparaturen nach Maß. Fiktiver Betrieb, gestaltet von derlocke.com.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23e8b931'/%3E%3Cpath d='M8 4v24M16 4v12M24 4v24' stroke='%232e241d' stroke-width='2.5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-bar">
+    <div class="wrap">
+      <p>Beispielseite mit einem erfundenen Betrieb. Gestaltet und gebaut von <a href="https://derlocke.com">Maximilian Locke</a> – <a href="../">weitere Beispiele</a></p>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="#">Schreinerei Brandl<small>Meisterbetrieb in Musterstadt</small></a>
+      <nav aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#leistungen">Leistungen</a></li>
+          <li><a href="#ablauf">Ablauf</a></li>
+          <li><a href="#werkstatt">Werkstatt</a></li>
+          <li><a href="#anfrage">Anfrage</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <h1 id="hero-title">Möbel, die genau passen.</h1>
+        <div class="hero-row">
+          <p>Einbauschränke für die Dachschräge, Treppen, Küchen und Reparaturen – geplant nach Ihrem Aufmaß und gebaut in unserer Werkstatt in Musterstadt.</p>
+          <a class="btn" href="#anfrage">Aufmaß anfragen</a>
+        </div>
+        <div class="ruler">{{RULER}}</div>
+      </div>
+    </section>
+
+    <section id="leistungen" aria-labelledby="leistungen-title">
+      <div class="wrap">
+        <h2 id="leistungen-title">Was wir bauen</h2>
+        <p class="lead">Jedes Stück beginnt mit einer Zeichnung und Ihren Maßen. Vier Beispiele aus unserer Werkstatt:</p>
+        <div class="drawings">
+          <article class="drawing">
+            {{SCHRANK}}
+            <h3>Einbauschrank unter der Dachschräge</h3>
+            <p>Nutzt den Raum, den kein Schrank aus dem Möbelhaus erreicht. Mit Schiebetüren, Schubladen oder offenen Fächern.</p>
+            <p class="spec">Beispiel: 2,40 m breit, Eiche geölt</p>
+          </article>
+          <article class="drawing">
+            {{TREPPE}}
+            <h3>Treppen aus Massivholz</h3>
+            <p>Wangen- und Faltwerktreppen, auch als Ersatz für eine alte Treppe, die knarzt oder zu steil ist.</p>
+            <p class="spec">Steigung und Auftritt nach DIN 18065 berechnet</p>
+          </article>
+          <article class="drawing">
+            {{KUECHE}}
+            <h3>Küchen nach Maß</h3>
+            <p>Fronten, Korpusse und Arbeitsplatten für Nischen und schiefe Wände im Altbau. Die Geräte suchen Sie aus, wir bauen sie ein.</p>
+            <p class="spec">Planung, Fertigung und Montage aus einer Hand</p>
+          </article>
+          <article class="drawing">
+            {{STUHL}}
+            <h3>Reparatur statt Neukauf</h3>
+            <p>Wackelnde Stühle, gerissene Tischplatten, klemmende Türen: Wir reparieren, was sich zu erhalten lohnt.</p>
+            <p class="spec">Kostenvoranschlag anhand von Fotos</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ablauf" aria-labelledby="ablauf-title">
+      <div class="wrap">
+        <h2 id="ablauf-title">So entsteht Ihr Möbel</h2>
+        <p class="lead">Von der ersten Anfrage bis zur Montage vergehen meist sechs bis acht Wochen.</p>
+        <ol class="steps">
+          <li><span class="mark">Woche 1</span><h3>Aufmaß bei Ihnen</h3><p>Wir messen vor Ort aus und besprechen Holz, Oberfläche und Beschläge. Das Aufmaß ist im Angebot enthalten.</p></li>
+          <li><span class="mark">Woche 2</span><h3>Zeichnung und Festpreis</h3><p>Sie bekommen eine Zeichnung mit allen Maßen und einen festen Preis. Holz bestellen wir erst nach Ihrer Freigabe.</p></li>
+          <li><span class="mark">Woche 3–6</span><h3>Fertigung in der Werkstatt</h3><p>Zuschnitt, Bearbeitung und Oberfläche entstehen bei uns. Auf Wunsch schicken wir Fotos vom Stand der Arbeit.</p></li>
+          <li><span class="mark">Woche 7</span><h3>Montage</h3><p>Die meisten Möbel bauen wir an einem Tag ein. Verpackung und Reste nehmen wir wieder mit.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="workshop" id="werkstatt" aria-labelledby="werkstatt-title">
+      <div class="wrap workshop-grid">
+        <div>
+          <h2 id="werkstatt-title">Die Werkstatt</h2>
+          <p>Seit 1987 bauen wir in Musterstadt Möbel nach Maß. Heute arbeiten zwei Meister und ein Auszubildender in der Werkstatt am Sägewerkweg.</p>
+          <p>Wir verwenden vor allem Eiche, Buche und Esche von Sägewerken aus der Region. Wo es geht, ölen wir das Holz, statt es zu lackieren – so lassen sich Kratzer später einfach ausbessern.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Gegründet</dt><dd>1987 in Musterstadt</dd></div>
+          <div><dt>Team</dt><dd>2 Meister, 1 Auszubildender</dd></div>
+          <div><dt>Hölzer</dt><dd>Eiche, Buche, Esche; Nussbaum auf Anfrage</dd></div>
+          <div><dt>Einsatzgebiet</dt><dd>Musterstadt und 30 km Umkreis</dd></div>
+          <div><dt>Gewährleistung</dt><dd>5 Jahre auf Möbel aus eigener Fertigung</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="anfrage" aria-labelledby="anfrage-title">
+      <div class="wrap">
+        <h2 id="anfrage-title">Aufmaß anfragen</h2>
+        <p class="lead">Beschreiben Sie kurz, was Sie sich vorstellen. Grobe Maße und Fotos helfen uns, den Termin vorzubereiten.</p>
+        <div class="contact-grid">
+          <form id="anfrage-form" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="art">Was soll gebaut werden?</label>
+                <select id="art" name="art">
+                  <option>Einbauschrank</option>
+                  <option>Treppe</option>
+                  <option>Küche</option>
+                  <option>Reparatur</option>
+                  <option>Etwas anderes</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="holz">Holz</label>
+                <select id="holz" name="holz">
+                  <option>Noch offen</option>
+                  <option>Eiche</option>
+                  <option>Buche</option>
+                  <option>Esche</option>
+                  <option>Nussbaum</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="masse">Grobe Maße <span class="hint">(optional, z. B. 240 × 110 × 60 cm)</span></label>
+              <input id="masse" name="masse" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="text">Beschreibung</label>
+              <textarea id="text" name="text" placeholder="Zum Beispiel: Schrank für die Dachschräge im Schlafzimmer, mit Schiebetüren."></textarea>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Ihr Name</label>
+                <input id="name" name="name" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="ort">PLZ und Ort</label>
+                <input id="ort" name="ort" autocomplete="postal-code">
+              </div>
+            </div>
+            <div class="field">
+              <label for="mail">E-Mail</label>
+              <input id="mail" name="mail" type="email" autocomplete="email" required>
+            </div>
+            <button class="btn" type="submit">Anfrage vorbereiten</button>
+            <pre class="preview" id="preview" hidden aria-live="polite"></pre>
+          </form>
+          <div class="info">
+            <h3>Werkstatt</h3>
+            <p>Schreinerei Brandl<br>Sägewerkweg 12<br>12345 Musterstadt</p>
+            <h3>Erreichbar</h3>
+            <table>
+              <tr><td>Mo–Do</td><td>7:00–16:30</td></tr>
+              <tr><td>Fr</td><td>7:00–12:00</td></tr>
+            </table>
+            <p>Werkstattbesuch nach Absprache.<br>E-Mail: <a href="mailto:info@schreinerei-brandl.example">info@schreinerei-brandl.example</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Schreinerei Brandl ist ein erfundener Betrieb. Alle Namen, Adressen und Angaben sind Beispiele.</span>
+      <span><a href="https://derlocke.com/impressum.html">Impressum</a> · <a href="https://derlocke.com/datenschutz.html">Datenschutz</a></span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('anfrage-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = e.target, v = function (n) { return f.elements[n].value.trim(); };
+      var out = document.getElementById('preview');
+      if (!v('name') || !f.elements.mail.checkValidity() || !v('mail')) {
+        out.hidden = false;
+        out.textContent = 'Bitte geben Sie Ihren Namen und eine gültige E-Mail-Adresse an, damit wir antworten können.';
+        (v('name') ? f.elements.mail : f.elements.name).focus();
+        return;
+      }
+      out.hidden = false;
+      out.textContent =
+        'An: info@schreinerei-brandl.example\n' +
+        'Betreff: Anfrage ' + v('art') + '\n\n' +
+        'Holz: ' + v('holz') + '\n' +
+        (v('masse') ? 'Maße: ' + v('masse') + '\n' : '') +
+        (v('ort') ? 'Ort: ' + v('ort') + '\n' : '') + '\n' +
+        (v('text') || '(keine Beschreibung)') + '\n\n' + v('name') + '\n' + v('mail') + '\n\n' +
+        '— Dies ist eine Demo: Auf einer echten Seite öffnet sich jetzt Ihr E-Mail-Programm mit diesem Text. Es wurde nichts verschickt.';
+    });
+  </script>
+</body>
+</html>
